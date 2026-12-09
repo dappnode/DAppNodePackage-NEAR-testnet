@@ -46,7 +46,7 @@
   "upstream": [
     {
       "repo": "near/nearcore",
-      "version": "2.13.4",
+      "version": "2.15.1",
       "arg": "UPSTREAM_VERSION"
     }
   ],
